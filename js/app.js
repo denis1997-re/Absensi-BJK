@@ -1,4 +1,4 @@
-const URL_SCRIPT = "https://script.google.com/macros/s/AKfycbwmY2Jc7i0YrG0pAPzsepvjo6ETnKtL_aA7tkklEaNQ74THdlvaQtQ_jvVnfs7m8Bx0Og/exec";
+const URL_SCRIPT = "https://script.google.com/macros/s/AKfycbynFaH8za22AGarXZ64XB7ddvdAHaECXROwF66STXylHXhl6FCv73yFMo8ipn85O-a5/exec";
 
 let fotoBase64 = "";
 let lokasiText = "";
@@ -128,4 +128,5 @@ async function kirimPresensi() {
     msgLabel.style.color = "#e74c3c";
     console.error(err);
   }
+
 }
